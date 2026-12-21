@@ -131,6 +131,7 @@
 | --------- | ---------- | --------------------------- |
 | Tripo AI  | 文字生成 3D 模型 | [官网](https://tripo3d.ai)    |
 | Meshy AI  | AI 3D 资产生成 | [官网](https://meshy.ai)      |
+| Seele AI | 从文字或参考图生成游戏角色和道具模型 | [官网](https://www.seeles.ai/3d-generator) |
 | Spline AI | 3D 设计工具    | [官网](https://spline.design) |
 | Luma AI   | NeRF 3D 重建 | [官网](https://lumalabs.ai)   |
 
