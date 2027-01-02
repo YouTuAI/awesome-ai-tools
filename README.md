@@ -71,6 +71,7 @@
 | ------------ | ----------- | ---------------------------------- |
 | Runway Gen-3 | AI 视频生成先驱   | [官网](https://runwayml.com)         |
 | Pika Labs    | 文字生成视频      | [官网](https://pika.art)             |
+| GenPlenty    | 图生视频与积分预估   | [官网](https://genplenty.com/)      |
 | Sora         | OpenAI 文生视频 | [官网](https://openai.com/sora)      |
 | 可灵 AI        | 快手文生视频      | [官网](https://klingai.kuaishou.com) |
 | 即梦 AI        | 字节文生视频      | [官网](https://jimeng.jianying.com)  |
